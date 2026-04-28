@@ -1,0 +1,1 @@
+export const GROUP_LINK = "https://chat.whatsapp.com/KDDlGV3BEd19wHC9yjoPBL";
